@@ -127,14 +127,12 @@ The table below expands the connections between technical skills and broader hum
 **Audience:** Middle-School and High-School levels  
 **Why this Progression:** Laying a strong foundation of Architecture should include the study of *Ancient Architecture* in ALL its forms.
 
-> **Current Status (June 2026):** This pathway and all associated Creature Genetics / World / Creature Simulation work is currently in a **pre-open-source security review phase for a larger, more detailed project.** Collaboration on the main project is limited to trusted developers only. Full open-sourcing, public repositories, and broad contribution pathways will be considered only after core security, architecture, and governance requirements are established and validated. Timeline: potentially one year before open-source ready. Other pathways in this hub (e.g., Cybersecurity Detection & Analysis) remain open for wider community contribution and student work.
-
 | Module | Resource | Level | Est. Effort | Prerequisites | Key Outcomes | Link |
 |--------|----------|-------|-------------|---------------|--------------|------|
-| 1. Core Genetics Engine | Creature Generator Lab | Beginner | 3–5 hours | Basic Python (or learn via the lab) | Implement deterministic genetics; generate, breed, and mutate creatures; export JSON | Internal (trusted collaborators only) |
-| 2. World & Expression Layer | Building Digital Worlds Lab | Beginner–Intermediate | 4–6 hours | To be determined | Apply environmental modifiers to creature Expression Layer; understand procedural narrative | Internal (trusted collaborators only) |
-| 3. Creature Simulation | Creature Personality/Profile Instances (future) | Intermediate | 5–8 hours | To be determined | Instantiate personalities; simulate simple interactions in abstract ETERNIA world | Internal (trusted collaborators only) |
-| 4. Testing the Modules | Philosophical Reflection | All levels | Variable (core 4–8 hrs + reflection) | To be determined | Build a multi-generation lineage artifact + 300–500 word reflection connecting creation myths, digital demiurgy, and personal insights | Internal (trusted collaborators only) |
+| 1. Core Genetics Engine | Creature Generator Lab | Beginner | 3–5 hours | Basic Python (or learn via the lab) | Implement deterministic genetics; generate, breed, and mutate creatures; export JSON | Planned Course |
+| 2. World & Expression Layer | Building Digital Worlds Lab | Beginner–Intermediate | 4–6 hours | To be determined | Apply environmental modifiers to creature Expression Layer; understand procedural narrative | Planned Course |
+| 3. Creature Simulation | Creature Personality/Profile Instances (future) | Intermediate | 5–8 hours | To be determined | Instantiate personalities; simulate simple interactions in abstract ETERNIA world | Planned Course |
+| 4. Testing the Modules | Philosophical Reflection | All levels | Variable (core 4–8 hrs + reflection) | To be determined | Build a multi-generation lineage artifact + 300–500 word reflection connecting creation myths, digital demiurgy, and personal insights | Planned Course |
 
 **Interdisciplinary Weave: Mythology, Symbolism & Digital Creation**
 
@@ -146,6 +144,8 @@ This pathway is deliberately designed to resonate with deep interests in creatio
 | Society & Social Structures | Structure Modifiers, influences on the Expression Layer | Treat mathematical and symbolic patterns as functional parameters that shape "reality" inside the simulation | Choose one trait from your creature. Assign it a Chain of Thought. Does the code honor, transform, or reveal new meaning in the symbol? | Strong resonance with symbolic systems / Cultures |
 | Evolution of Governments | Hierarchy within Social Structures | Graphs + Archeology + Narratives vs Known Structures | Critical Thinking / how governments grow vs collapse | Best Practice Emphasized with clear logics on shedding Outdated / Irrelevant Boundaries |
 | Markets and Trade Routes | Security / Clear Protocol / Trust | Critical Thinking Focused | From Cement to Wire to Wireless | Why Security will always be an important Layer |
+
+> **Current Status (June 2026):** This pathway #2 and all associated Creature Genetics / World / Creature Simulation work is currently in a **pre-open-source security review phase for a larger, more detailed project.** Collaboration on the main project is limited to trusted developers only. Full open-sourcing, public repositories, and broad contribution pathways will be considered only after core security, architecture, and governance requirements are established and validated. Timeline: potentially one year before open-source ready. Other pathways in this hub (e.g., Cybersecurity Detection & Analysis) remain open for wider community contribution and student work.
 
 ### Future / Emerging Pathways (Community Proposed)
 - **AR & Spatial Computing** — Building on creature visualization and world simulation.
