@@ -4,11 +4,11 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![GitHub issues](https://img.shields.io/github/issues/Squirrel814/Interwoven-Education)](https://github.com/Squirrel814/Interwoven-Education/issues)
-[![GitHub stars](https://img.shields.io/github/stars/Squirrel814/Interwoven-Education?style=social)](https://github.com/Squirrel814/Interwoven-Education/stargazers)
+[![GitHub issues](https://img.shields.io/github/issues/Interwoven-Projects/Interwoven-Education)](https://github.com/Interwoven-Projects/Interwoven-Education/issues)
+[![GitHub stars](https://img.shields.io/github/stars/Interwoven-Projects/Interwoven-Education?style=social)](https://github.com/Interwoven-Projects/Interwoven-Education/stargazers)
 
-**Repository:** [github.com/Squirrel814/Interwoven-Education](https://github.com/Squirrel814/Interwoven-Education)  
-**Part of:** [Interwoven Projects Community](https://github.com/Squirrel814/Interwoven-Projects-Community)
+**Repository:** [github.com/Interwoven-Projects/Interwoven-Education](https://github.com/Interwoven-Projects/Interwoven-Education)  
+**Part of:** [Interwoven Projects Community](https://github.com/Interwoven-Projects/Interwoven-Projects-Community)
 
 ---
 
@@ -107,6 +107,7 @@ flowchart TD
 
 | Module | Resource | Level | Est. Effort | Prerequisites | Key Outcomes | Link |
 |--------|----------|-------|-------------|---------------|--------------|------|
+| 0. Personal Safety & Documentation | Personal Security Walkthrough | Beginner | 2–4 hours | None — recommended before packet labs | Document suspicious files safely; basic home-network checks; know when to escalate; build an evidence package | [Personal_Security_Walkthrough](https://github.com/Squirrel814/Personal_Security_Walkthrough) |
 | 1. Foundations of Observation | Wireshark Basics Lab | Beginner | 4–6 hours | Basic networking (IP addressing, TCP/UDP, ports) or willingness to learn alongside | Capture/filter packets; identify protocols & anomalies; produce clear documentation | [Standalone repo — to be linked] |
 | 2. Automation & Scripting | Python Packet Analysis Toolkit (planned) | Beginner–Intermediate | 6–8 hours | Python basics + Module 1 | Write scripts to detect scans, C2 beacons, DNS tunneling, ARP issues in pcapng files | [Planned — linked from hub] |
 | 3. Advanced Detection & Defense | ARP Poisoning, MITM & Ethical Boundaries Lab (planned) | Intermediate | 5–7 hours | Modules 1–2 | Detect/mitigate poisoning attacks; articulate ethical/legal boundaries of offensive techniques | [Planned] |
@@ -166,6 +167,7 @@ This pathway is deliberately designed to resonate with deep interests in creatio
 |------|------|-------|----------------|-------------------|--------|------|
 | Creature Generator Lab | Lab | Beginner | Python, JSON data modeling, procedural generation, deterministic genetics, mutations | Build a standalone creature genetics simulation engine supporting breeding eligibility, expression derivation, and Master Seed lineage tracing. Exportable JSON artifacts. | Active / Proposed | [Standalone repo — link upon creation] |
 | Wireshark Basics Lab | Lab | Beginner | Network fundamentals, packet capture & filtering, protocol analysis, basic threat detection | Step-by-step, beginner-friendly introduction to Wireshark. Identify scans, beacons, tunneling, and document findings professionally. | Active / Proposed | [Standalone repo — link upon creation] |
+| Personal Security Walkthrough | Walkthrough | Beginner | Personal safety, file forensics basics, evidence documentation, escalation | Calm, cross-platform DIY investigation guide (Windows, macOS, Linux). LLM-assisted templates and frameworks. | Active | [github.com/Squirrel814/Personal_Security_Walkthrough](https://github.com/Squirrel814/Personal_Security_Walkthrough) |
 | [Additional labs welcomed] | Lab | Varies | Varies | Propose via issue or PR following template in `labs/` | Proposed | Open an issue |
 
 ### Tutorials (Guided Walkthroughs)
@@ -314,7 +316,7 @@ Inspired by the need for accessible, interdisciplinary, open education in cybers
 - **Issues** — Report problems or suggest improvements
 - **Pull Requests** — All contributions welcome
 - **X / Twitter** — Follow updates via @SquirrelleyR and #InterwovenEducation
-- **Related Hub** — [Interwoven-Projects-Community](https://github.com/Squirrel814/Interwoven-Projects-Community)
+- **Related Hub** — [Interwoven-Projects-Community](https://github.com/Interwoven-Projects/Interwoven-Projects-Community)
 
 ---
 
